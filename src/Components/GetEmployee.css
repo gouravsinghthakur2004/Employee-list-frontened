@@ -1,0 +1,62 @@
+.emp-list-container {
+    padding: 30px;
+    background-color: #f4f6f8;
+    min-height: 100vh;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.emp-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.emp-table th,
+.emp-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.emp-table th {
+    background-color: #007bff;
+    color: white;
+}
+
+.emp-table input {
+    width: 90%;
+    padding: 5px;
+}
+
+.btn {
+    padding: 5px 10px;
+    margin: 2px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    color: white;
+}
+
+.btn.edit {
+    background-color: #28a745;
+}
+
+.btn.delete {
+    background-color: #dc3545;
+}
+
+.btn.save {
+    background-color: #007bff;
+}
+
+.btn.cancel {
+    background-color: #6c757d;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
