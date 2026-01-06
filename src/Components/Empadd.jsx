@@ -16,7 +16,7 @@ function Empadd() {
         e.preventDefault();
 
         try {
-            const res = await axios.post("http://localhost:8000/emp/add", { name, age, city, salary });
+            const res = await axios.post("https://employee-list-backened.onrender.com/emp/add", { name, age, city, salary });
             console.log(res.data);
             alert("Employee added successfully");
             navigate("/get-employee");

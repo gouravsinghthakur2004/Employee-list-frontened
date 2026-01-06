@@ -17,7 +17,7 @@ function GetEmployee() {
     // GET employees
     const fetchEmployees = async () => {
         try {
-            const res = await axios.get("http://localhost:8000/emp/get");
+            const res = await axios.get("https://employee-list-backened.onrender.com/emp/get");
             setEmployees(res.data);
         } catch (err) {
             console.error(err);
@@ -32,7 +32,7 @@ function GetEmployee() {
     const deleteEmployee = async (id) => {
         if (window.confirm("Are you sure you want to delete?")) {
             try {
-                await axios.delete(`http://localhost:8000/emp/delete/${id}`);
+                await axios.delete(`https://employee-list-backened.onrender.com/emp/delete/${id}`);
                 fetchEmployees();
             } catch (err) {
                 console.error(err);
@@ -54,7 +54,7 @@ function GetEmployee() {
     // UPDATE employee
     const updateEmployee = async (id) => {
         try {
-            await axios.put(`http://localhost:8000/emp/update/${id}`, editData);
+            await axios.put(`https://employee-list-backened.onrender.com/emp/update/${id}`, editData);
             setEditId(null);
             fetchEmployees();
         } catch (err) {
